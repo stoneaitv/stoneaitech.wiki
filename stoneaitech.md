@@ -12,6 +12,11 @@ https://blog.naver.com/goldbugsuk/224151271601
 ***
 <img width="539" height="842" alt="image" src="https://github.com/user-attachments/assets/b146de90-920c-4a6b-ace3-66736684b465" />
 
+
+***
+<img width="1114" height="621" alt="image" src="https://github.com/user-attachments/assets/91f4f43e-d9dd-4994-9d4c-1f05e77e4627" />
+
+
 ---
 
 # 📌 2. 설명 문장
